@@ -1,1 +1,1 @@
-![DEADLYLANDS](https://github.com/DARKNEET69/deadly-lands/blob/main/resources/pictures/art.png)
+![deadly-lands](https://github.com/DARKNEET69/deadly-lands/blob/dev/resources/images/img1.jpg)
